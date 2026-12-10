@@ -43,7 +43,7 @@
   },
   "dependencies": {
     "l2js-client": "file:../dist/",
-    "ws": "^8.18.3"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@types/node": "^26.6.3",
